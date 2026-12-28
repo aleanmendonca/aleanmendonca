@@ -37,7 +37,10 @@ Hoje meu foco é **comunicação via WhatsApp em escala** e **automação de pro
 ### 📊 Atividade no GitHub
 
 <p>
-  <img src="https://streak-stats.demolab.com?user=aleanmendonca&locale=pt_BR&hide_border=true" alt="Sequência de contribuições" height="165">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=aleanmendonca&locale=pt_BR&hide_border=true&theme=github-dark-blue">
+    <img src="https://streak-stats.demolab.com?user=aleanmendonca&locale=pt_BR&hide_border=true" alt="Sequência de contribuições" height="165">
+  </picture>
 </p>
 
 ### 📫 Contato
